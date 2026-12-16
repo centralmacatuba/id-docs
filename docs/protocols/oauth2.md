@@ -135,7 +135,7 @@ Use os valores publicados para `authorization_endpoint`, `token_endpoint`, `jwks
 
 ## Scopes
 
-O portal de registro aceita `openid`, `profile`, `email` e `offline_access`. O scope `openid` é obrigatório para solicitações OIDC. A lista anunciada nos metadados do servidor pode incluir capacidades que não estão disponíveis no formulário de registro; não tente solicitar scopes não aprovados para o seu cliente.
+O catálogo de scopes é fechado: o portal de registro aceita somente `openid`, `profile`, `email` e `offline_access`. O scope `openid` é obrigatório para solicitações OIDC. Não tente solicitar scopes fora dessa lista ou não aprovados para o seu cliente.
 
 ## Refresh tokens
 
