@@ -1,6 +1,6 @@
 # Descoberta e endpoints
 
-O CM ID publica metadados padronizados na raiz do issuer. A descoberta é a fonte de verdade para os endpoints e as capacidades disponíveis.
+Quando estiver operacional, o CM ID publica metadados padronizados na raiz do issuer. A descoberta é a fonte de verdade para os endpoints e as capacidades disponíveis. O serviço ainda não foi implantado; consulte o [estado do serviço](/status) antes de tentar consumir os metadados.
 
 ## Issuer padrão
 

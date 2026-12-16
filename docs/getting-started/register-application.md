@@ -1,5 +1,7 @@
 # Registrar uma aplicação
 
+> **Estado atual (16/12/2026):** o portal de aplicações ainda não está acessível, porque o serviço não foi implantado nem homologado. Esta página descreve como o registro funcionará quando for aberto; acompanhe a página de [estado do serviço](/status). Não há data de abertura anunciada.
+
 O registro é feito pelo titular da conta no portal de desenvolvedores do CM ID:
 
 **[Abrir portal de aplicações](https://id.centralmacatuba.qzz.io/conta/aplicacoes/desenvolvedor)**
@@ -62,7 +64,7 @@ Não use uma URL genérica para cobrir vários ambientes. Registre cada callback
 | `email` | Solicita claims relacionadas ao endereço de e-mail. |
 | `offline_access` | Solicita a possibilidade de obter refresh tokens, sujeita às políticas aplicáveis. |
 
-O scope `openid` é obrigatório. O portal aceita de um a quatro scopes distintos por solicitação. A lista de scopes efetivamente anunciada pelo issuer pode incluir capacidades adicionais que não estão disponíveis no formulário de registro de aplicações; consulte sempre os metadados de descoberta e não solicite permissões que o portal não oferece.
+O scope `openid` é obrigatório. O portal aceita de um a quatro scopes distintos por solicitação. O catálogo de scopes é fechado: são somente os quatro scopes da tabela acima. Não solicite scopes fora dessa lista.
 
 ## Métodos de autenticação do cliente
 

@@ -36,4 +36,10 @@ Primeira versão publicada da documentação para desenvolvedores e integradores
 
 ## Não lançado
 
-Ainda não há mudanças adicionais documentadas para uma próxima versão.
+Atualização de estado pré-abertura (16/12/2026):
+
+- Fundação do serviço concluída e integrada ao repositório principal; o serviço ainda não foi implantado nem homologado e nenhum cliente está registrado.
+- Registro de aplicações declarado fechado até a implantação em staging e a homologação de ponta a ponta, sem data de abertura anunciada.
+- Catálogo de scopes declarado fechado: `openid`, `profile`, `email` e `offline_access`.
+- Device authorization esclarecido como restrito ao cliente oficial de linha de comando, fora do portal de aplicações.
+- Orientação sobre o `sub` como identificador opaco e vínculo de conta por `iss` + `sub`, sem usar e-mail como chave.

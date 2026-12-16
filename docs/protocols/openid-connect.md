@@ -4,13 +4,13 @@ OpenID Connect (OIDC) é uma camada de identidade construída sobre OAuth 2.0. N
 
 ## Descoberta
 
-O issuer publica o documento OpenID Connect Discovery em:
+Quando estiver operacional, o issuer publica o documento OpenID Connect Discovery em:
 
 ```text
 https://id.centralmacatuba.qzz.io/.well-known/openid-configuration
 ```
 
-Leia esse documento em tempo de configuração ou utilize uma biblioteca OIDC que faça descoberta automática. Os endpoints, algoritmos e capacidades efetivamente suportados devem ser obtidos dos metadados publicados, não copiados de exemplos desatualizados.
+O serviço ainda não foi implantado; consulte o [estado do serviço](/status). Quando a descoberta estiver disponível, leia esse documento em tempo de configuração ou utilize uma biblioteca OIDC que faça descoberta automática. Os endpoints, algoritmos e capacidades efetivamente suportados devem ser obtidos dos metadados publicados, não copiados de exemplos desatualizados.
 
 ## Fluxo recomendado
 
@@ -48,6 +48,8 @@ Consulte `claims_supported` no documento de descoberta para conhecer as claims a
 - Solicite somente os dados necessários e explique ao usuário por que a aplicação precisa deles.
 - Utilize os valores validados pela biblioteca OIDC; não confie em claims obtidas apenas pela decodificação do JWT.
 - Reavalie a disponibilidade das claims quando os metadados do issuer mudarem.
+
+O `sub` é um identificador opaco da pessoa para a sua aplicação: trate-o como uma chave sem significado próprio, sem tentar correlacionar o mesmo usuário entre aplicações diferentes. Não use o endereço de e-mail como chave de identidade, pois ele pode mudar; o vínculo da conta deve ser feito pelo par `iss` + `sub` validado.
 
 ## Logout
 

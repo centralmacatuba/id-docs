@@ -21,6 +21,10 @@ Quando a plataforma suportar associação de links HTTPS ao aplicativo (por exem
 
 Se a plataforma ou o ambiente não oferecer um mecanismo HTTPS de retorno compatível com as regras do portal, confirme previamente com o mantenedor do serviço qual fluxo é suportado; não contorne a validação com callbacks não registrados.
 
+## Device authorization
+
+O fluxo de device authorization (código exibido no dispositivo e confirmado em outro aparelho) existe apenas para o cliente oficial de linha de comando da Central Macatuba. Ele não está aberto ao portal de aplicações: aplicações de terceiros registradas pelo portal usam Authorization Code com PKCE e Redirect URI HTTPS, como descrito acima.
+
 ## Armazenamento e segurança
 
 - Proteja tokens no armazenamento seguro do sistema operacional.
