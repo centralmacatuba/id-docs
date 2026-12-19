@@ -17,7 +17,7 @@ O scope `openid` é obrigatório. O portal aceita de um a quatro scopes distinto
 
 O catálogo de scopes do CM ID é fechado: são somente `openid`, `profile`, `email` e `offline_access`. Não há scopes adicionais de capacidades específicas para solicitar.
 
-Use somente scopes que tenham sido explicitamente aprovados para o Client ID e concedidos no fluxo de autorização. Quando o serviço estiver operacional, os metadados de descoberta devem anunciar esse mesmo conjunto; em caso de diferença entre esta tabela e os metadados, considere os metadados como a descrição dinâmica do servidor e confirme a elegibilidade do cliente com a equipe responsável pelo serviço.
+Use somente scopes que tenham sido explicitamente aprovados para o Client ID e concedidos no fluxo de autorização. Os metadados de descoberta devem anunciar esse mesmo conjunto; em caso de diferença entre esta tabela e os metadados, considere os metadados como a descrição dinâmica do servidor e confirme a elegibilidade do cliente com a equipe responsável pelo serviço.
 
 ## Princípio do menor privilégio
 

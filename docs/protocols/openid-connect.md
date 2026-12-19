@@ -4,13 +4,13 @@ OpenID Connect (OIDC) é uma camada de identidade construída sobre OAuth 2.0. N
 
 ## Descoberta
 
-Quando estiver operacional, o issuer publica o documento OpenID Connect Discovery em:
+O issuer publica o documento OpenID Connect Discovery em:
 
 ```text
 https://id.centralmacatuba.qzz.io/.well-known/openid-configuration
 ```
 
-O serviço ainda não foi implantado; consulte o [estado do serviço](/status). Quando a descoberta estiver disponível, leia esse documento em tempo de configuração ou utilize uma biblioteca OIDC que faça descoberta automática. Os endpoints, algoritmos e capacidades efetivamente suportados devem ser obtidos dos metadados publicados, não copiados de exemplos desatualizados.
+O serviço foi implantado em produção, com abertura pública programada para 19/12/2026, às 19h (horário de Brasília); antes desse horário, o acesso público à descoberta pode permanecer restrito — consulte o [estado do serviço](/status). Leia esse documento em tempo de configuração ou utilize uma biblioteca OIDC que faça descoberta automática. Os endpoints, algoritmos e capacidades efetivamente suportados devem ser obtidos dos metadados publicados, não copiados de exemplos desatualizados.
 
 ## Fluxo recomendado
 
