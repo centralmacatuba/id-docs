@@ -30,7 +30,7 @@ features:
 Esta documentação explica como registrar uma aplicação e integrá-la ao Central Macatuba - ID. Os exemplos e orientações públicas são limitados às funcionalidades disponibilizadas pelo serviço.
 
 ::: warning Estado de disponibilidade
-A presença de uma funcionalidade nesta documentação não significa, por si só, que o serviço esteja liberado para produção. Antes de integrar, consulte os metadados de descoberta e o [estado do serviço](/status).
+O serviço foi implantado em produção, com abertura pública programada para 19/12/2026, às 19h (horário de Brasília), e a homologação de ponta a ponta dos fluxos dos clientes oficiais está em andamento após a abertura. A presença de uma funcionalidade nesta documentação não significa, por si só, que uma integração esteja homologada. Antes de integrar, consulte os metadados de descoberta e o [estado do serviço](/status).
 :::
 
 ## Comece por aqui

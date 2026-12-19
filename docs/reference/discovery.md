@@ -1,6 +1,6 @@
 # Descoberta e endpoints
 
-Quando estiver operacional, o CM ID publica metadados padronizados na raiz do issuer. A descoberta é a fonte de verdade para os endpoints e as capacidades disponíveis. O serviço ainda não foi implantado; consulte o [estado do serviço](/status) antes de tentar consumir os metadados.
+O CM ID, implantado em produção com abertura pública programada para 19/12/2026, às 19h (horário de Brasília), publica metadados padronizados na raiz do issuer. A descoberta é a fonte de verdade para os endpoints e as capacidades disponíveis. Antes do horário de abertura, o acesso público aos metadados pode permanecer restrito; consulte o [estado do serviço](/status).
 
 ## Issuer padrão
 

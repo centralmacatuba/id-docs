@@ -2,6 +2,8 @@
 
 O **Central Macatuba - ID (CM ID)** é o serviço de identidade digital do ecossistema Central Macatuba. Ele permite que aplicações integradas utilizem uma identidade central para autenticar pessoas, respeitando os fluxos de autorização e o consentimento do titular.
 
+> **Estado em 19/12/2026:** serviço implantado em produção, com abertura pública programada para 19/12/2026, às 19h (horário de Brasília). A homologação de ponta a ponta dos fluxos dos clientes oficiais está em andamento após a abertura; consulte o [estado do serviço](/status).
+
 ## Antes de integrar
 
 1. Identifique o tipo da aplicação e o ambiente em que ela será executada.

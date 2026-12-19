@@ -36,7 +36,14 @@ Primeira versão publicada da documentação para desenvolvedores e integradores
 
 ## Não lançado
 
-Atualização de estado pré-abertura (16/12/2026):
+Atualização de estado — abertura pública (19/12/2026), que substitui o estado pré-abertura registrado abaixo:
+
+- Serviço implantado em produção, com abertura pública programada para o lançamento em 19/12/2026, às 19h (horário de Brasília); antes desse horário, o acesso público ao issuer e ao portal pode permanecer restrito.
+- Clientes oficiais registrados: `Central Macatuba - HOST`, `Central Macatuba - Telegram BOT`, `Central Macatuba - Admin`, `Central Macatuba - Discord BOT`, `Central Macatuba - CLI`, `Central Macatuba - Cloudflare Access` e `Central Macatuba - Mcraft`. Cliente da Wiki ainda não registrado.
+- Homologação de ponta a ponta dos fluxos dos clientes oficiais em andamento após a abertura; registro de cliente não equivale a homologação concluída.
+- Catálogo de scopes fechado e inalterado: `openid`, `profile`, `email` e `offline_access`.
+
+Atualização de estado pré-abertura (16/12/2026), registro histórico substituído pela atualização acima:
 
 - Fundação do serviço concluída e integrada ao repositório principal; o serviço ainda não foi implantado nem homologado e nenhum cliente está registrado.
 - Registro de aplicações declarado fechado até a implantação em staging e a homologação de ponta a ponta, sem data de abertura anunciada.

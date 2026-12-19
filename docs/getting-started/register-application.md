@@ -1,6 +1,6 @@
 # Registrar uma aplicação
 
-> **Estado atual (16/12/2026):** o portal de aplicações ainda não está acessível, porque o serviço não foi implantado nem homologado. Esta página descreve como o registro funcionará quando for aberto; acompanhe a página de [estado do serviço](/status). Não há data de abertura anunciada.
+> **Estado atual (19/12/2026):** o serviço foi implantado em produção, com abertura pública programada para 19/12/2026, às 19h (horário de Brasília). Antes desse horário, o acesso público ao portal pode permanecer restrito. A partir da abertura, novas solicitações podem ser enviadas pelo portal, sujeitas a revisão; aprovação e provisionamento são etapas distintas e podem ocorrer de forma gradual durante a homologação de ponta a ponta dos fluxos, que está em andamento. Acompanhe a página de [estado do serviço](/status).
 
 O registro é feito pelo titular da conta no portal de desenvolvedores do CM ID:
 

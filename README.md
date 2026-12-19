@@ -13,7 +13,7 @@ Documentação para desenvolvedores e integradores do **Central Macatuba - ID (C
 
 O site está publicado no domínio personalizado. Alterações enviadas à branch `principal` são validadas e, quando aprovadas, publicadas pelo workflow do GitHub Actions.
 
-> **Importante:** a publicação deste site não significa que o serviço CM ID esteja homologado ou liberado para uso em produção. Consulte a [página de estado do serviço](https://docs.id.centralmacatuba.qzz.io/status) e os metadados públicos do issuer antes de integrar.
+> **Importante:** o serviço CM ID foi implantado em produção, com abertura pública programada para 19/12/2026, às 19h (horário de Brasília), e a homologação de ponta a ponta dos fluxos dos clientes oficiais está em andamento após a abertura. A publicação deste site, por si só, não comprova a homologação de uma integração. Consulte a [página de estado do serviço](https://docs.id.centralmacatuba.qzz.io/status) e os metadados públicos do issuer antes de integrar.
 
 ## Desenvolvimento local
 
@@ -114,4 +114,4 @@ O domínio personalizado `docs.id.centralmacatuba.qzz.io` já está configurado 
 
 Este repositório contém a documentação pública, a configuração VitePress, os workflows, os testes e os scripts de validação. O site de documentação está publicado no GitHub Pages em [docs.id.centralmacatuba.qzz.io](https://docs.id.centralmacatuba.qzz.io/), com atualizações publicadas a partir da branch `principal` após a validação da CI.
 
-A publicação da documentação e a aprovação da compilação não comprovam, isoladamente, a disponibilidade, a segurança operacional ou a homologação do serviço de identidade para produção. Consulte a página de estado e os metadados de descoberta antes de realizar integrações.
+O serviço foi implantado em produção, com abertura pública programada para 19/12/2026, às 19h (horário de Brasília), clientes oficiais registrados e homologação de ponta a ponta dos fluxos em andamento após a abertura. A publicação da documentação e a aprovação da compilação não comprovam, isoladamente, a disponibilidade, a segurança operacional ou a homologação de uma integração. Consulte a página de estado e os metadados de descoberta antes de realizar integrações.
