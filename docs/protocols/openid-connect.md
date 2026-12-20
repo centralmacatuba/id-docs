@@ -39,6 +39,8 @@ A aplicação deve validar, no mínimo, conforme OIDC Core e utilizando uma bibl
 
 A lista de chaves públicas pode mudar. Bibliotecas OIDC devem atualizar o JWKS conforme os cabeçalhos de cache e o comportamento de descoberta.
 
+O CM ID assina ID Tokens atualmente com `ES256` (ECDSA P-256), anunciado em `id_token_signing_alg_values_supported` no documento de descoberta. Não fixe um algoritmo no código da aplicação: valide pelo JWKS/discovery, aceitando o algoritmo anunciado — fixar um algoritmo antigo (como `EdDSA`, usado até 20/12/2026) quebra a validação quando o issuer troca de chave.
+
 ## Claims e consentimento
 
 Consulte `claims_supported` no documento de descoberta para conhecer as claims anunciadas pelo issuer. Os scopes `profile` e `email` solicitam acesso às claims correspondentes, além do scope obrigatório `openid`; a presença de uma claim na lista de metadados não garante que ela será preenchida em todos os tokens ou para todos os usuários.
