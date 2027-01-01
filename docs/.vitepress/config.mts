@@ -78,14 +78,14 @@ export default defineConfig({
         ]
       }
     ],
-    socialLinks: [{ icon: "github", link: "https://github.com/centralmacatuba/id-docs" }],
+    socialLinks: [{ icon: "github", link: "https://github.com/central-macatuba/id-docs" }],
     footer: {
       message: "Projeto independente e gratuito, sem vínculo com a Prefeitura Municipal de Macatuba.",
       copyright: "Central Macatuba · Central Macatuba - ID"
     },
     search: { provider: "local" },
     editLink: {
-      pattern: "https://github.com/centralmacatuba/id-docs/edit/principal/docs/:path",
+      pattern: "https://github.com/central-macatuba/id-docs/edit/principal/docs/:path",
       text: "Editar esta página no GitHub"
     }
   }
