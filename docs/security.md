@@ -40,7 +40,7 @@ Não publique detalhes exploráveis de uma vulnerabilidade do serviço de identi
 
 Se ainda não conhece um canal privado de reporte, abra uma issue pública com o título **Solicitação de canal privado para reporte de segurança**. Informe somente que precisa de um meio seguro de contato. Não inclua descrição da falha, componente afetado, passos de reprodução, prova de conceito, logs ou dados técnicos. Aguarde os mantenedores fornecerem um canal privado e compartilhe os detalhes somente por esse canal.
 
-A política [`SECURITY.md`](https://github.com/centralmacatuba/id-docs/blob/principal/SECURITY.md) descreve o procedimento de reporte privado para vulnerabilidades deste repositório de documentação. Ela não substitui o canal privado do serviço CM ID.
+A política [`SECURITY.md`](https://github.com/central-macatuba/id-docs/blob/principal/SECURITY.md) descreve o procedimento de reporte privado para vulnerabilidades deste repositório de documentação. Ela não substitui o canal privado do serviço CM ID.
 
 ## Privacidade
 
