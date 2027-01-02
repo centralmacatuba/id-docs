@@ -13,8 +13,7 @@ updates:
     labels:
       - dependencies
     commit-message:
-      prefix: chore
-      include: scope
+      prefix: "chore(deps)"
     assignees:
       - centralmacatubaBOT
       - desenvolvedor-ee
@@ -37,10 +36,9 @@ updates:
     labels:
       - dependencies
       - github-actions
+    commit-message:
+      prefix: "chore(ci)"
     assignees:
       - centralmacatubaBOT
       - desenvolvedor-ee
       - desenvolvedoree-bot
-    commit-message:
-      prefix: ci
-      include: scope
